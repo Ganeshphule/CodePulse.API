@@ -12,6 +12,7 @@ namespace CodePulse.API.Controllers
     [ApiController]
     public class AuthController : ControllerBase
     {
+
         private readonly UserManager<IdentityUser> userManager;
         private readonly ITokenRepository _tokenRepository;
 
